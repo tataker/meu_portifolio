@@ -3,35 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre mim - Thaynara Raquel Penha Ribeiro</title>
+    <title>Sobre mim — Thaynara Raquel Penha Ribeiro</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
     <main class="container">
         <!-- Seção de Perfil -->
-        <div class="profile-section">
-            <img src="foto.jpeg" alt="Foto de Perfil da Thaynara" class="profile-img">
+        <div class="profile-section reveal">
+            <div class="profile-ring">
+                <img src="foto.jpeg" alt="Foto de Perfil de Thaynara Raquel Penha Ribeiro" class="profile-img">
+            </div>
             <h1>Thaynara Raquel Penha Ribeiro</h1>
-            <p class="subtitle">Desenvolvedor Front-end no Programa Trilhas</p>
+            <p class="subtitle">Técnica de Enfermagem • Iniciante em Programação</p>
         </div>
 
         <!-- Conteúdo Sobre Mim -->
-        <div class="content-box" style="width: 100%; text-align: left; background: rgba(255, 255, 255, 0.7); padding: 20px; border-radius: 8px; border: 1px solid rgba(200, 180, 220, 0.5); margin-bottom: 25px;">
-            <h2 style="font-size: 1.2rem; margin-bottom: 10px; color: #333; text-align: center;">Sobre mim</h2>
-            <p style="font-size: 0.95rem; color: #555; line-height: 1.6; margin-bottom: 10px;">
-                Olá! Sou a Thaynara, entusiasta da área tecnológica e estudante no Programa Trilhas. Meu objetivo é consolidar meus conhecimentos em desenvolvimento web, criando interfaces funcionais, limpas e responsivas.
+        <section class="content-box reveal">
+            <h2><i class="fa-solid fa-heart-pulse"></i> Sobre mim</h2>
+            <p>
+                Olá! Sou a <strong>Thaynara</strong>, <strong>Técnica de Enfermagem</strong> apaixonada por cuidar de pessoas e, hoje, estudante iniciante de desenvolvimento <strong>Front-end</strong> no <strong>Programa Trilhas</strong>.
             </p>
-            <p style="font-size: 0.95rem; color: #555; line-height: 1.6;">
-                Busco constantemente evoluir minhas competências técnicas para construir uma carreira sólida como Desenvolvedora Front-end e entregar excelentes experiências aos usuários.
+            <p>
+                Meu grande objetivo é <strong>interligar a Saúde e a Tecnologia</strong>: usar o que aprendo em programação para criar soluções práticas, simples e acessíveis que realmente facilitem a rotina de quem trabalha na linha de frente de hospitais, UPAs e clínicas — como o <strong>PlantãoFácil</strong>, que nasceu diretamente da minha vivência com escalas e permutas.
             </p>
+            <p>
+                Acredito que a tecnologia faz mais sentido quando resolve problemas reais. Estou em constante evolução nos estudos de HTML, CSS, JavaScript e Git/GitHub para construir projetos cada vez melhores.
+            </p>
+
+            <div class="skills-grid">
+                <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+                <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                <span class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+                <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+                <span class="skill-tag"><i class="fa-solid fa-user-nurse"></i> Enfermagem</span>
+            </div>
+        </section>
+
+        <!-- Botões de Navegação -->
+        <div class="nav-buttons reveal">
+            <a href="projetos.html" class="btn btn-destaque">
+                <i class="fa-solid fa-folder-open"></i>
+                <span>Ver meus projetos</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+            <a href="index.html" class="btn">
+                <i class="fa-solid fa-house"></i>
+                <span>Voltar à Página Inicial</span>
+                <i class="fa-solid fa-chevron-left arrow"></i>
+            </a>
         </div>
 
-        <!-- Botão de Retorno -->
-        <div class="nav-buttons">
-            <a href="index.html" class="btn">Voltar à Página Inicial</a>
-        </div>
+        <footer class="footer reveal">
+            <p>Feito com <span class="heart">♥</span> por Thaynara Raquel Penha Ribeiro • <span id="ano-atual">2026</span></p>
+        </footer>
     </main>
 
+    <script src="script.js"></script>
 </body>
 </html>

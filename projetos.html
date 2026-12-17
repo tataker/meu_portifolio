@@ -3,36 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meus Projetos - Thaynara Raquel Penha Ribeiro</title>
+    <title>Meus Projetos — Thaynara Raquel Penha Ribeiro</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
     <main class="container">
         <!-- Seção de Perfil -->
-        <div class="profile-section">
-            <img src="foto.jpeg" alt="Foto de Perfil da Thaynara" class="profile-img">
+        <div class="profile-section reveal">
+            <div class="profile-ring">
+                <img src="foto.jpeg" alt="Foto de Perfil de Thaynara Raquel Penha Ribeiro" class="profile-img">
+            </div>
             <h1>Thaynara Raquel Penha Ribeiro</h1>
-            <p class="subtitle">Desenvolvedor Front-end no Programa Trilhas</p>
+            <p class="subtitle">Projetos Publicados • Saúde & Tecnologia</p>
         </div>
 
-        <!-- Lista de Projetos (Cards) -->
-        <div class="projects-container" style="width: 100%; display: flex; flex-direction: column; gap: 15px; margin-bottom: 25px;">
-            <h2 style="font-size: 1.2rem; margin-bottom: 5px; color: #333;">Meus Projetos</h2>
-            
-            <!-- Card de Exemplo 1 -->
-            <div class="project-card" style="background: rgba(255, 255, 255, 0.8); border: 1px solid rgba(200, 180, 220, 0.5); border-radius: 8px; padding: 15px; text-align: left; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
-                <h3 style="font-size: 1.05rem; margin-bottom: 5px; color: #333;">Projeto Lógica de Programação</h3>
-                <p style="font-size: 0.9rem; color: #666; margin-bottom: 12px;">Primeiro trabalho desenvolvido no programa, aplicando conceitos fundamentais de lógica e algoritmos.</p>
-                <a href="https://github.com" target="_blank" class="btn" style="padding: 10px; font-size: 0.9rem; text-align: center;">Ver no GitHub</a>
-            </div>
-        </div>
+        <!-- Lista de Projetos -->
+        <section class="projects-container">
+            <h2 class="section-title reveal"><i class="fa-solid fa-rocket"></i> Meus Projetos</h2>
+
+            <!-- Projeto 1: PlantãoFácil -->
+            <article class="project-card reveal">
+                <div class="project-header">
+                    <h3><i class="fa-solid fa-hospital"></i> PlantãoFácil</h3>
+                    <span class="project-status">Publicado</span>
+                </div>
+                <p>
+                    Aplicação web criada para unir minha rotina na enfermagem com programação. Permite organizar escalas em até 3 hospitais/UPAs (incluindo ciclos alternados dia/noite), detectar conflitos de horário, registrar permutas e alternar entre modo claro e noturno.
+                </p>
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>localStorage</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://tataker.github.io/plantao-facil/" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">
+                        <i class="fa-solid fa-globe"></i> Acessar Site
+                    </a>
+                    <a href="https://github.com/tataker/plantao-facil" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        <i class="fab fa-github"></i> Ver Código
+                    </a>
+                </div>
+            </article>
+
+            <!-- Projeto 2: Formulário com Validação (Desafio 2) -->
+            <article class="project-card reveal">
+                <div class="project-header">
+                    <h3><i class="fa-solid fa-file-pen"></i> Formulário com Validação</h3>
+                    <span class="project-status">Publicado</span>
+                </div>
+                <p>
+                    Projeto colaborativo do Programa Trilhas com layout responsivo e validação completa em JavaScript para nome, data de nascimento, CPF, e-mail, telefone e termos de uso.
+                </p>
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Git</span>
+                </div>
+                <div class="project-actions">
+                    <a href="https://tataker.github.io/Formul-rio/" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-primary">
+                        <i class="fa-solid fa-globe"></i> Acessar Site
+                    </a>
+                    <a href="https://github.com/tataker/Formul-rio" target="_blank" rel="noopener noreferrer" class="btn-card">
+                        <i class="fab fa-github"></i> Ver Código
+                    </a>
+                </div>
+            </article>
+
+            <!-- Para adicionar outro projeto no futuro, copie um bloco <article class="project-card"> acima e troque os links -->
+        </section>
 
         <!-- Botão de Retorno -->
-        <div class="nav-buttons">
-            <a href="index.html" class="btn">Voltar à Página Inicial</a>
+        <div class="nav-buttons reveal">
+            <a href="index.html" class="btn">
+                <i class="fa-solid fa-house"></i>
+                <span>Voltar à Página Inicial</span>
+                <i class="fa-solid fa-chevron-left arrow"></i>
+            </a>
         </div>
+
+        <footer class="footer reveal">
+            <p>Feito com <span class="heart">♥</span> por Thaynara Raquel Penha Ribeiro • <span id="ano-atual">2026</span></p>
+        </footer>
     </main>
 
+    <script src="script.js"></script>
 </body>
 </html>

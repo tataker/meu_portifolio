@@ -3,39 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio - Thaynara Raquel Penha Ribeiro</title>
+    <title>Portfólio — Thaynara Raquel Penha Ribeiro</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Biblioteca FontAdviser/FontAwesome utilizada para renderizar os ícones do GitHub e LinkedIn de forma limpa -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
     <main class="container">
         <!-- Seção de Perfil -->
-        <div class="profile-section">
-            <img src="foto.jpeg" alt="Foto de Perfil da Thaynara" class="profile-img">
+        <div class="profile-section reveal">
+            <div class="profile-ring">
+                <img src="foto.jpeg" alt="Foto de Perfil de Thaynara Raquel Penha Ribeiro" class="profile-img">
+            </div>
             <h1>Thaynara Raquel Penha Ribeiro</h1>
-            <p class="subtitle">Desenvolvedor Front-end no Programa Trilhas</p>
+            <p class="subtitle">
+                <span id="typed-text">Técnica de Enfermagem & Dev Front-end</span><span class="cursor">|</span>
+            </p>
+            <div class="badges-area">
+                <span class="badge-pill"><i class="fa-solid fa-heart-pulse"></i> Saúde</span>
+                <span class="badge-pill"><i class="fa-solid fa-code"></i> Front-end</span>
+                <span class="badge-pill"><i class="fa-solid fa-laptop-medical"></i> Programa Trilhas</span>
+            </div>
         </div>
 
         <!-- Botões de Navegação -->
-        <div class="nav-buttons">
-            <a href="sobre.html" class="btn">Sobre mim</a>
-            <a href="projetos.html" class="btn">Veja meus projetos</a>
-            <a href="https://drive.google.com" target="_blank" class="btn">Acesse os meus certificados</a>
-        </div>
+        <nav class="nav-buttons reveal">
+            <a href="sobre.html" class="btn">
+                <i class="fa-solid fa-user"></i>
+                <span>Sobre mim</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+            <a href="projetos.html" class="btn btn-destaque">
+                <i class="fa-solid fa-folder-open"></i>
+                <span>Veja meus projetos publicados</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+            <a href="https://tataker.github.io/plantao-facil/" target="_blank" rel="noopener noreferrer" class="btn">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Acessar PlantãoFácil</span>
+                <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+            </a>
+            <a href="https://drive.google.com" target="_blank" rel="noopener noreferrer" class="btn">
+                <i class="fa-solid fa-certificate"></i>
+                <span>Meus certificados</span>
+                <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+            </a>
+        </nav>
 
         <!-- Redes Sociais -->
-        <div class="social-icons">
-            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <div class="social-icons reveal">
+            <a href="https://github.com/tataker" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
         </div>
 
         <!-- Rodapé -->
-        <footer class="footer">
-            <p>Feito com ♥ por Thaynara Raquel Penha Ribeiro</p>
+        <footer class="footer reveal">
+            <p>Feito com <span class="heart">♥</span> por Thaynara Raquel Penha Ribeiro • <span id="ano-atual">2026</span></p>
         </footer>
     </main>
 
+    <script src="script.js"></script>
 </body>
 </html>
